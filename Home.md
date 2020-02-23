@@ -1,7 +1,7 @@
 
 
 ## 各部名称
-![](https://i.imgur.com/CIYZaVf.jpg)
+![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
 機能の選択、ループ回数の指定を行います。<br>
 長押しすると、装置が再起動されます。
