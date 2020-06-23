@@ -1,6 +1,7 @@
+[PDFダウンロード](https://github.com/nigameme/manual6/raw/master/%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf)  
 自動化装置の更新サービスを開始致しました。  
 [こちら](https://page.auctions.yahoo.co.jp/jp/auction/f437251689)からご注文頂けます。  
-[PDFダウンロード](https://github.com/nigameme/manual6/raw/master/%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf)  
+
 
 ## 各部名称
 ![](https://i.imgur.com/YoLcVZL.jpg)
